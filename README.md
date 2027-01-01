@@ -3,11 +3,14 @@
 </div>
 
 <p align="center">
+  <a href="https://vishal-solanki.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-f59e0b?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
   <a href="https://www.linkedin.com/in/vishal-solanki-91ab60248/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:vishalsinghsolanki2001@gmail.com">
-    <img src="https://img.shields.io/badge/Email-vishalsinghsolanki2001%40gmail.com-f59e0b?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-vishalsinghsolanki2001%40gmail.com-161b22?style=flat-square&logo=gmail&logoColor=f59e0b&labelColor=0d1117" alt="Email" />
   </a>
   <img src="https://img.shields.io/github/followers/TheGreatVishal?style=flat-square&label=Followers&color=161b22&labelColor=0d1117" alt="GitHub Followers" />
   <img src="https://img.shields.io/badge/Location-Jaipur%2C%20India-161b22?style=flat-square&labelColor=0d1117" alt="Location" />
@@ -31,7 +34,7 @@ I build **production web runtimes, Cloudflare Edge proxies, and AI agent infrast
 | **MultiLipi Edge & MCP** | Live in-browser translation runtime, `<15ms` Cloudflare Edge SEO workers, multi-tenant white-labeling, and an MCP server for autonomous AI agents. | `TypeScript` `TanStack Start` `Python` `Cloudflare Workers` `MCP` | *Production* |
 | **Aaryans Associates** | Commercial real-estate & vehicle listing platform with parametric filtering, indexed Postgres search, and role-based admin workflows. | `Next.js` `TypeScript` `Prisma` `PostgreSQL` | [Live](https://www.aaryansassociates.com) |
 | **DonorSeeker** | Full-stack TypeScript platform connecting donors and seekers. | `TypeScript` `Web` | [Repo](https://github.com/TheGreatVishal/donorseeker) |
-| **Tech Space** | Social hub with global channels, 1-on-1 messaging, and bidirectional friend graphs. | `Django` `Python` `JavaScript` | [Live](https://vishalsolanki.pythonanywhere.com/welcome) · [Repo](https://github.com/TheGreatVishal/tech-space) |
+| **Tech Space** | Social hub with global channels, 1-on-1 messaging, and bidirectional friend graphs. | `Django` `Python` `JavaScript` | [Live](https://vishalsolanki.pythonanywhere.com/welcome)<br>[Repo](https://github.com/TheGreatVishal/tech-space) |
 | **N-Queens Concurrency Solver** | Parallel backtracking solver using POSIX `pthreads` and bitmasks (`N=17` in 472s, `N=16` in 55s, `N=15` in 7.4s). | `C` `POSIX Threads` `Bitmasks` | [Repo](https://github.com/TheGreatVishal/N-Queen-in-C) |
 | **Multi-Client Java Chat** | Multi-threaded TCP/IP socket client-server chat engine with synchronized buffers and Swing GUI. | `Java` `Sockets` `Multi-Threading` | [Repo](https://github.com/TheGreatVishal/ChatApplication_JAVA) |
 
@@ -72,7 +75,7 @@ I build **production web runtimes, Cloudflare Edge proxies, and AI agent infrast
 ### GitHub Activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=TheGreatVishal&show_icons=true&include_all_commits=true&count_private=true&bg_color=0d1117&border_color=30363d&title_color=f59e0b&icon_color=f59e0b&text_color=c9d1d9&hide_rank=false" alt="Vishal's GitHub stats" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=TheGreatVishal&theme=github_dark" alt="Vishal's GitHub stats" />
   <img height="165" src="https://streak-stats.demolab.com?user=TheGreatVishal&background=0d1117&border=30363d&ring=f59e0b&fire=f97316&currStreakLabel=f59e0b&currStreakNum=f0f6fc&sideNums=f0f6fc&sideLabels=c9d1d9&dates=8b949e" alt="Vishal's GitHub streak" />
 </p>
 
